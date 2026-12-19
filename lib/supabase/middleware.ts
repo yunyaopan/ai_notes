@@ -40,6 +40,9 @@ export async function updateSession(request: NextRequest) {
   if (
     !user &&
     request.nextUrl.pathname !== '/' &&
+    !request.nextUrl.pathname.startsWith('/painting-tonal-analyzer') &&
+    !request.nextUrl.pathname.startsWith('/api/painting-analysis') &&
+    !request.nextUrl.pathname.startsWith('/api/painting-image') &&
     !request.nextUrl.pathname.startsWith('/login') &&
     !request.nextUrl.pathname.startsWith('/auth') &&
     !request.nextUrl.pathname.startsWith('/error') &&

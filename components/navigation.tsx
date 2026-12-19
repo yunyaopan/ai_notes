@@ -27,6 +27,9 @@ export function Navigation() {
             <Link href={"/recipes"} className="text-xs sm:text-sm hover:underline">
               Recipes
             </Link>
+            <Link href={"/painting-tonal-analyzer"} className="text-xs sm:text-sm hover:underline">
+              Tonal Analyzer
+            </Link>
             <Link href={"/pricing"} className="text-xs sm:text-sm hover:underline">
               Pricing
             </Link>
