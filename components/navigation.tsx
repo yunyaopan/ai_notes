@@ -24,6 +24,9 @@ export function Navigation() {
             <Link href={"/protected/tracker"} className="text-xs sm:text-sm hover:underline">
               Tracker
             </Link>
+            <Link href={"/recipes"} className="text-xs sm:text-sm hover:underline">
+              Recipes
+            </Link>
             <Link href={"/pricing"} className="text-xs sm:text-sm hover:underline">
               Pricing
             </Link>
